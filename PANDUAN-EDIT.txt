@@ -1,0 +1,134 @@
+PANDUAN EDIT TEMPLATE WEBSITE OLSHOP
+====================================
+
+Panduan ini dibuat untuk pemula. Ikuti langkahnya pelan-pelan ya.
+
+--------------------------------------------------
+1. CARA BUKA FILE
+--------------------------------------------------
+1. Siapkan file "index.html".
+2. Buka file itu pakai aplikasi edit teks:
+   - Di HP: bisa pakai aplikasi Acode, QuickEdit, atau editor teks lain.
+   - Di laptop/PC: bisa pakai Notepad.
+3. Kalau sudah selesai edit, simpan file (Save).
+
+Tips: sebelum edit, sebaiknya copy dulu file "index.html" sebagai cadangan.
+
+
+--------------------------------------------------
+2. CARA GANTI NOMOR WHATSAPP
+--------------------------------------------------
+Ada 2 hal yang perlu diganti:
+
+A. GANTI LINK WHATSAPP (untuk tombol chat)
+1. Tekan fitur "Cari/Find" di editor.
+2. Cari tulisan ini:
+   6281234567890
+3. Ganti dengan nomor WA kamu.
+   Gunakan format 62 (bukan 0 di depan).
+
+   Contoh:
+   Nomor WA kamu: 0812-9876-5432
+   Maka ditulis: 6281298765432
+
+4. Ganti semua nomor 6281234567890 yang ketemu (biasanya ada beberapa tombol WA).
+   Pastikan semuanya sudah diganti.
+
+B. GANTI NOMOR YANG TAMPIL DI BAGIAN BAWAH (FOOTER)
+1. Cari tulisan ini:
+   0812-3456-7890
+2. Ganti dengan nomor WA kamu yang mau ditampilkan.
+
+Contoh:
+   WhatsApp: 0812-9876-5432
+
+
+--------------------------------------------------
+3. CARA GANTI HARGA
+--------------------------------------------------
+1. Tekan fitur "Cari/Find".
+2. Cari tulisan harga yang mau diganti. Contoh harga di template:
+   Rp49.000
+   Rp99.000
+   Rp199.000
+
+3. Ganti dengan harga produk kamu.
+
+Contoh:
+   Rp49.000  -> ganti jadi Rp75.000
+   Rp99.000  -> ganti jadi Rp120.000
+   Rp199.000 -> ganti jadi Rp250.000
+
+Tips:
+- Ganti satu per satu dengan teliti.
+- Pastikan angka dan tulisan "Rp" tidak terhapus.
+- Kalau ada harga coret (harga lama), ganti juga supaya sesuai.
+
+
+--------------------------------------------------
+4. CARA GANTI TEKS / TULISAN
+--------------------------------------------------
+Kamu bisa mengganti hampir semua tulisan di template ini.
+
+Cara paling mudah:
+1. Pakai fitur "Cari/Find".
+2. Ketik kata/kalimat yang ingin diganti.
+3. Tulis kalimat baru.
+4. Simpan file.
+
+Contoh teks yang sering diganti:
+
+- Nama brand:
+  Cari: NamaBrandKamu
+  Ganti dengan nama toko/brand kamu.
+
+- Judul utama:
+  Cari: Capek Bikin
+  atau
+  Cari: Konten Sendiri?
+  Lalu ganti dengan judul yang kamu mau.
+
+- Teks promo di paling atas:
+  Cari: Promo Spesial Hari Ini — Hemat sampai 50%!
+  Ganti dengan promo kamu.
+
+- Deskripsi singkat:
+  Cari kalimat yang ingin diubah, lalu ketik ulang sesuai kebutuhan.
+
+- Nama paket dan isi paket:
+  Cari: Paket Hemat
+  Cari: Paket Lengkap
+  Lalu ganti nama, deskripsi, dan daftar fiturnya.
+
+
+--------------------------------------------------
+5. CARA CEK HASIL EDIT
+--------------------------------------------------
+1. Simpan file "index.html".
+2. Buka file "index.html" dengan browser (Chrome/Firefox).
+3. Cek:
+   - Tombol WhatsApp sudah ke nomor kamu?
+   - Harga sudah benar?
+   - Teks sudah sesuai?
+
+Kalau tombol WhatsApp ditekan, harusnya langsung membuka chat ke nomor kamu.
+
+
+--------------------------------------------------
+6. KALAU ADA SALAH
+--------------------------------------------------
+- Jangan panik.
+- Kalau salah edit, pakai file cadangan yang tadi sudah dicopy.
+- Lalu ulangi edit dari awal.
+
+Tips penting:
+- Jangan menghapus tanda seperti <  >  "  =
+- Hanya ganti tulisan/angka yang ada di dalamnya.
+- Edit sedikit demi sedikit, lalu simpan dan cek.
+
+
+--------------------------------------------------
+SELESAI
+--------------------------------------------------
+Kalau sudah paham langkah di atas, kamu sudah bisa edit template ini sendiri.
+Selamat mencoba!
